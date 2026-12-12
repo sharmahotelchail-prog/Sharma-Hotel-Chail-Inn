@@ -29,9 +29,10 @@ export function Navbar() {
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-500",
-        scrolled || open
-          ? "bg-primary/95 backdrop-blur-md shadow-[0_10px_40px_-30px_black]"
+        scrolled && !open
+          ? "bg-charcoal/80 shadow-[0_18px_50px_-30px_black] backdrop-blur-xl"
           : "bg-transparent",
+        open && "bg-primary",
       )}
     >
       <motion.div
@@ -71,9 +72,10 @@ export function Navbar() {
         <div className="hidden lg:block">
           <a
             href="/contact#booking"
-            className="inline-flex items-center bg-gold px-6 py-3 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-charcoal transition-colors hover:bg-gold-soft"
+            className="group relative inline-flex items-center overflow-hidden rounded-full bg-gold px-6 py-3 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-charcoal transition-all hover:-translate-y-0.5 hover:shadow-[0_12px_30px_-12px_oklch(0.77_0.1_78/0.6)]"
           >
-            Book Your Stay
+            <span className="gold-frame absolute inset-0 translate-y-full transition-transform duration-500 group-hover:translate-y-0" />
+            <span className="relative">Book Your Stay</span>
           </a>
         </div>
 
@@ -106,7 +108,7 @@ export function Navbar() {
                   <Link
                     to={l.href}
                     className={cn(
-                      "block border-b border-ivory/10 py-4 font-[family-name:var(--font-display)] text-3xl",
+                      "block border-b border-ivory/10 py-4 font-[family-name:var(--font-display)] text-3xl transition-colors hover:text-gold",
                       pathname === l.href ? "text-gold" : "text-ivory",
                     )}
                   >
@@ -118,7 +120,7 @@ export function Navbar() {
             <div className="mt-8 flex flex-col gap-3 px-7">
               <a
                 href="/contact#booking"
-                className="bg-gold py-4 text-center text-[0.7rem] uppercase tracking-[0.24em] text-charcoal"
+                className="rounded-full bg-gold py-4 text-center text-[0.7rem] uppercase tracking-[0.24em] text-charcoal transition-colors hover:bg-gold-soft"
               >
                 Book Your Stay
               </a>

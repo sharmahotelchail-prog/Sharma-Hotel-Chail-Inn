@@ -35,8 +35,17 @@ export function PageHero({
   return (
     <section className="relative flex min-h-[62svh] items-end overflow-hidden">
       <div className="absolute inset-0">
-        <img src={image} alt={imageAlt} className="size-full object-cover" fetchPriority="high" />
+        <motion.img
+          src={image}
+          alt={imageAlt}
+          fetchPriority="high"
+          initial={{ scale: 1.15 }}
+          animate={{ scale: 1.05 }}
+          transition={{ duration: 2.4, ease: [0.22, 1, 0.36, 1] }}
+          className="size-full object-cover"
+        />
         <div className="absolute inset-0 bg-gradient-to-b from-charcoal/75 via-charcoal/50 to-charcoal/85" />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-background to-transparent" />
       </div>
       <div className="relative mx-auto w-full max-w-7xl px-5 pt-40 pb-20 lg:px-10">
         <motion.p

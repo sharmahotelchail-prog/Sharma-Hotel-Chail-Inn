@@ -1,19 +1,44 @@
-import { motion } from "motion/react";
+import { useEffect, useState } from "react";
+import { motion, AnimatePresence } from "motion/react";
 import { ChevronDown } from "lucide-react";
 import mountainHotel from "@/assets/mountain-hotel.png";
+import exterior from "@/assets/exterior.png";
+import terraceView from "@/assets/terrace-view.png";
+import roomBalcony from "@/assets/room-balcony.png";
 import { defaultEnquiry, telLink } from "@/lib/hotel";
 import { WhatsAppIcon, PhoneIcon } from "./brand-icons";
 
+const slides = [
+  { src: mountainHotel, alt: "Himalayan valley view near Sharma Hotel Chail Inn, Himachal Pradesh" },
+  { src: exterior, alt: "Exterior of Sharma Hotel Chail Inn with balcony rooms in Chail" },
+  { src: terraceView, alt: "Terrace overlooking the Himalayan valley at Chail" },
+  { src: roomBalcony, alt: "Private balcony with forest view at Sharma Hotel Chail Inn" },
+];
+
 export function Hero() {
+  const [index, setIndex] = useState(0);
+
+  useEffect(() => {
+    const t = setInterval(() => setIndex((i) => (i + 1) % slides.length), 6000);
+    return () => clearInterval(t);
+  }, []);
+
   return (
     <section id="home" className="relative flex min-h-[100svh] items-center overflow-hidden">
       <div className="absolute inset-0">
-        <img
-          src={mountainHotel}
-          alt="Himalayan valley view near Sharma Hotel Chail, Himachal Pradesh"
-          className="size-full origin-center object-cover animate-slow-zoom"
-          fetchPriority="high"
-        />
+        <AnimatePresence mode="popLayout">
+          <motion.img
+            key={index}
+            src={slides[index].src}
+            alt={slides[index].alt}
+            initial={{ opacity: 0, scale: 1.12 }}
+            animate={{ opacity: 1, scale: 1.04 }}
+            exit={{ opacity: 0, scale: 1.14 }}
+            transition={{ opacity: { duration: 1.6 }, scale: { duration: 7.5, ease: "linear" } }}
+            className="absolute inset-0 size-full object-cover"
+            fetchPriority={index === 0 ? "high" : "low"}
+          />
+        </AnimatePresence>
         <div className="absolute inset-0 bg-gradient-to-b from-charcoal/70 via-charcoal/45 to-charcoal/85" />
       </div>
 
@@ -32,7 +57,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           className="mt-6 max-w-3xl text-[2.6rem] leading-[1.02] text-ivory sm:text-6xl lg:text-7xl"
         >
-          Your Mountain Escape in Chail.
+          Your Mountain Escape <span className="text-shimmer">in Chail.</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 22 }}
@@ -52,9 +77,10 @@ export function Hero() {
         >
           <a
             href="#booking"
-            className="inline-flex min-h-12 items-center rounded-full bg-gold px-8 py-4 text-[0.7rem] font-medium uppercase tracking-[0.16em] text-charcoal shadow-lg transition-all hover:-translate-y-0.5 hover:bg-gold-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+            className="group relative inline-flex min-h-12 items-center overflow-hidden rounded-full bg-gold px-8 py-4 text-[0.7rem] font-medium uppercase tracking-[0.16em] text-charcoal shadow-lg transition-all hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
           >
-            Book Your Stay
+            <span className="gold-frame absolute inset-0 translate-y-full transition-transform duration-500 group-hover:translate-y-0" />
+            <span className="relative">Book Your Stay</span>
           </a>
           <a
             href={defaultEnquiry}
@@ -70,6 +96,29 @@ export function Hero() {
           >
             <PhoneIcon className="size-4" /> Call Now
           </a>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2 }}
+          className="mt-14 flex gap-2.5"
+        >
+          {slides.map((_, i) => (
+            <button
+              key={i}
+              type="button"
+              aria-label={`Show hero image ${i + 1}`}
+              onClick={() => setIndex(i)}
+              className="group p-1"
+            >
+              <span
+                className={`block h-0.5 rounded-full transition-all duration-500 ${
+                  i === index ? "w-10 bg-gold" : "w-5 bg-ivory/40 group-hover:bg-ivory/70"
+                }`}
+              />
+            </button>
+          ))}
         </motion.div>
       </div>
 

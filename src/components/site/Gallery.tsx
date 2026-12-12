@@ -15,18 +15,18 @@ import dinning from "@/assets/dinning.png";
 
 const shots = [
   { src: exterior, alt: "Sharma Hotel Chail Inn building exterior with balconies" },
-  { src: roomDeluxe, alt: "Bright guest room with double bed at Sharma Hotel Chail" },
-  { src: restaurantHall, alt: "Wood-panelled dining hall at Sharma Hotel Chail" },
-  { src: roomFamily, alt: "Family room with flat-screen TV at Sharma Hotel Chail" },
+  { src: roomDeluxe, alt: "Bright guest room with double bed at Sharma Hotel Chail Inn" },
+  { src: restaurantHall, alt: "Wood-panelled dining hall at Sharma Hotel Chail Inn" },
+  { src: roomFamily, alt: "Family room with flat-screen TV at Sharma Hotel Chail Inn" },
   { src: mountainHotel, alt: "Chail Palace and Himalayan hillside near the hotel" },
   { src: roomBalcony, alt: "Guest bed with forest view through the window" },
   { src: diningArea, alt: "Restaurant seating with green velvet chairs" },
   { src: roomValleyView, alt: "Room with balcony access and mountain views" },
   { src: terraceView, alt: "Open-air terrace with panoramic Himalayan valley views" },
-  { src: banner1, alt: "Scenic mountain views around Sharma Hotel Chail" },
+  { src: banner1, alt: "Scenic mountain views around Sharma Hotel Chail Inn" },
   { src: banner2, alt: "Peaceful pine forest and valley landscape in Chail" },
-  { src: banner3, alt: "Himalayan hill station backdrop near Sharma Hotel Chail" },
-  { src: dinning, alt: "Warm indoor dining setting at Sharma Hotel Chail" },
+  { src: banner3, alt: "Himalayan hill station backdrop near Sharma Hotel Chail Inn" },
+  { src: dinning, alt: "Warm indoor dining setting at Sharma Hotel Chail Inn" },
 ];
 
 export function Gallery() {

@@ -16,15 +16,15 @@ export const Route = createFileRoute("/rooms")({
       {
         name: "description",
         content:
-          "Compare rooms at Sharma Hotel Chail: Standard Cosy Double ₹1,800–₹2,500 and Deluxe Balcony Mountain-View ₹2,500–₹3,200 per room per night. Ask us for Family and Premium Valley-View rates.",
+          "Compare rooms at Sharma Hotel Chail Inn: Standard Cosy Double ₹1,800–₹2,500 and Deluxe Balcony Mountain-View ₹2,500–₹3,200 per room per night. Ask us for Family and Premium Valley-View rates.",
       },
-      { property: "og:title", content: "Rooms & Suites | Sharma Hotel Chail" },
+      { property: "og:title", content: "Rooms & Suites | Sharma Hotel Chail Inn" },
       {
         property: "og:description",
         content:
           "Balcony mountain-view rooms, family rooms and cosy doubles in Chail, Himachal Pradesh.",
       },
-      { rel: "canonical", href: "https://sharmahotelchail.com/rooms" },
+      { rel: "canonical", href: "https://www.sharmahotelchailinn.com/rooms" },
     ],
   }),
   component: RoomsPage,
@@ -38,7 +38,7 @@ function RoomsPage() {
         title="Rooms Made for Mountain Mornings."
         intro="Every room is kept spotless and simple, with private balconies, mountain views and the hills doing most of the decorating."
         image={roomDeluxe}
-        imageAlt="Spacious mountain-view room with private balcony at Sharma Hotel Chail"
+        imageAlt="Spacious mountain-view room with private balcony at Sharma Hotel Chail Inn"
       >
         <GoldButton href="/contact#booking">Check Availability</GoldButton>
         <OutlineButton href={`https://wa.me/${HOTEL.whatsapp}`} target="_blank" tone="light">

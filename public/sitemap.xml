@@ -1,43 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sharmahotelchail.com/</loc>
+    <loc>https://www.sharmahotelchailinn.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sharmahotelchail.com/about</loc>
+    <loc>https://www.sharmahotelchailinn.com/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sharmahotelchail.com/rooms</loc>
+    <loc>https://www.sharmahotelchailinn.com/rooms</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://sharmahotelchail.com/dining</loc>
+    <loc>https://www.sharmahotelchailinn.com/dining</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sharmahotelchail.com/facilities</loc>
+    <loc>https://www.sharmahotelchailinn.com/facilities</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sharmahotelchail.com/gallery</loc>
+    <loc>https://www.sharmahotelchailinn.com/gallery</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sharmahotelchail.com/chail</loc>
+    <loc>https://www.sharmahotelchailinn.com/chail</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog/best-places-to-visit-in-chail</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://sharmahotelchail.com/contact</loc>
+    <loc>https://www.sharmahotelchailinn.com/blog/best-time-to-visit-chail</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog/how-to-reach-chail-from-delhi-and-chandigarh</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog/things-to-do-in-chail</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog/chail-in-december-and-january-snowfall-guide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog/where-to-stay-in-chail-hotels-guide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

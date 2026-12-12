@@ -9,20 +9,20 @@ export const Route = createFileRoute("/gallery")({
   head: () => ({
     meta: [
       {
-        title: "Photo Gallery | Sharma Hotel Chail, Himachal Pradesh",
+        title: "Photo Gallery | Sharma Hotel Chail Inn, Himachal Pradesh",
       },
       {
         name: "description",
         content:
-          "Browse photos of Sharma Hotel Chail — rooms with mountain-view balconies, the restaurant, dining spaces, terraces and Himalayan scenery around Chail, Himachal Pradesh.",
+          "Browse photos of Sharma Hotel Chail Inn — rooms with mountain-view balconies, the restaurant, dining spaces, terraces and Himalayan scenery around Chail, Himachal Pradesh.",
       },
-      { property: "og:title", content: "Photo Gallery | Sharma Hotel Chail" },
+      { property: "og:title", content: "Photo Gallery | Sharma Hotel Chail Inn" },
       {
         property: "og:description",
         content:
-          "Photos of rooms, dining spaces, terraces and Himalayan views around Sharma Hotel Chail.",
+          "Photos of rooms, dining spaces, terraces and Himalayan views around Sharma Hotel Chail Inn.",
       },
-      { rel: "canonical", href: "https://sharmahotelchail.com/gallery" },
+      { rel: "canonical", href: "https://www.sharmahotelchailinn.com/gallery" },
     ],
   }),
   component: GalleryPage,
@@ -36,7 +36,7 @@ function GalleryPage() {
         title="A Look Around the Property."
         intro="Rooms, dining spaces, the building and the views that surround it — a small visual tour before you arrive."
         image={terraceView}
-        imageAlt="Open-air terrace with panoramic Himalayan valley views at Sharma Hotel Chail"
+        imageAlt="Open-air terrace with panoramic Himalayan valley views at Sharma Hotel Chail Inn"
       >
         <GoldButton href="/contact#booking">Book Your Stay</GoldButton>
         <OutlineButton href={`https://wa.me/${HOTEL.whatsapp}`} target="_blank" tone="light">

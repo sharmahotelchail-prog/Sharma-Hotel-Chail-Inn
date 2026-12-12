@@ -18,26 +18,27 @@ import { Testimonials } from "@/components/site/Testimonials";
 import { FAQ } from "@/components/site/FAQ";
 import { Booking } from "@/components/site/Booking";
 import { MapSection } from "@/components/site/MapSection";
+import { Sparkles } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       {
-        title: "Sharma Hotel Chail | Mountain View Stay in Chail, Himachal Pradesh",
+        title: "Sharma Hotel Chail Inn | Best Hotel in Chail for Mountain View Stay",
       },
       {
         name: "description",
         content:
-          "Find a peaceful hotel in Chail, Himachal Pradesh. Sharma Hotel Chail offers comfortable rooms, balcony and mountain views, family-friendly stays, dining and easy booking by phone or WhatsApp.",
+          "Looking for the best hotel in Chail? Sharma Hotel Chail Inn offers comfortable rooms, balcony and mountain views, family-friendly stays, on-site dining and easy booking by phone or WhatsApp. Near Chail Wildlife Sanctuary & Chail Palace.",
       },
-      { property: "og:title", content: "Sharma Hotel Chail | A Peaceful Stay in the Hills" },
+      { property: "og:title", content: "Sharma Hotel Chail Inn | A Peaceful Stay in the Hills" },
       {
         property: "og:description",
         content:
           "Comfortable rooms, mountain-view balconies and warm hospitality in Chail, Himachal Pradesh.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://sharmahotelchail.com/" }],
+    links: [{ rel: "canonical", href: "https://www.sharmahotelchailinn.com/" }],
   }),
   component: Index,
 });
@@ -51,7 +52,7 @@ const stayHighlights = [
 
 function StayHighlights() {
   return (
-    <section aria-label="Sharma Hotel Chail highlights" className="relative z-10 -mt-8 px-5">
+    <section aria-label="Sharma Hotel Chail Inn highlights" className="relative z-10 -mt-8 px-5">
       <div className="mx-auto grid max-w-6xl overflow-hidden rounded-2xl border border-border bg-card shadow-[0_20px_60px_-38px_rgba(20,45,35,.55)] sm:grid-cols-2 lg:grid-cols-4">
         {stayHighlights.map((item, index) => (
           <div
@@ -72,11 +73,46 @@ function StayHighlights() {
   );
 }
 
+function GoldMarquee() {
+  const items = [
+    "Mountain Views",
+    "Private Balconies",
+    "Family Rooms",
+    "On-Site Dining",
+    "Free Wi-Fi",
+    "Free Parking",
+    "Near Chail Sanctuary",
+  ];
+  return (
+    <div
+      aria-hidden
+      className="gold-frame relative z-10 overflow-hidden border-y border-gold/40 py-3.5"
+    >
+      <div className="marquee-track gap-10 pr-10">
+        {[0, 1].map((copy) => (
+          <div key={copy} className="flex shrink-0 items-center gap-10">
+            {items.map((item) => (
+              <span
+                key={`${copy}-${item}`}
+                className="flex items-center gap-10 text-[0.65rem] font-medium uppercase tracking-[0.3em] whitespace-nowrap text-charcoal"
+              >
+                {item}
+                <Sparkles className="size-3.5 text-charcoal/60" />
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function Index() {
   return (
     <SiteLayout>
       <Hero />
       <StayHighlights />
+      <GoldMarquee />
       <Welcome />
       <Highlights />
       <Rooms />

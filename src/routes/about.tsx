@@ -10,20 +10,20 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       {
-        title: "About Us | Sharma Hotel Chail, Himachal Pradesh",
+        title: "About Us | Sharma Hotel Chail Inn, Himachal Pradesh",
       },
       {
         name: "description",
         content:
-          "Learn about Sharma Hotel Chail — a peaceful Himalayan boutique hotel in Chail with clean rooms, private mountain-view balconies, free Wi-Fi, parking and warm Himachali hospitality.",
+          "Learn about Sharma Hotel Chail Inn — a peaceful Himalayan boutique hotel in Chail with clean rooms, private mountain-view balconies, free Wi-Fi, parking and warm Himachali hospitality.",
       },
-      { property: "og:title", content: "About Us | Sharma Hotel Chail" },
+      { property: "og:title", content: "About Us | Sharma Hotel Chail Inn" },
       {
         property: "og:description",
         content:
           "A peaceful Himalayan boutique stay in Chail — clean rooms, mountain views and warm hospitality.",
       },
-      { rel: "canonical", href: "https://sharmahotelchail.com/about" },
+      { rel: "canonical", href: "https://www.sharmahotelchailinn.com/about" },
     ],
   }),
   component: AboutPage,
@@ -35,9 +35,9 @@ function AboutPage() {
       <PageHero
         eyebrow="About Us"
         title="A Small Hotel with a Big View."
-        intro="Sharma Hotel Chail is a family-run stay in the hills of Chail, Himachal Pradesh — kept simple, spotless and welcoming."
+        intro="Sharma Hotel Chail Inn is a family-run stay in the hills of Chail, Himachal Pradesh — kept simple, spotless and welcoming."
         image={exterior}
-        imageAlt="Exterior of Sharma Hotel Chail with balcony rooms in Chail, Himachal Pradesh"
+        imageAlt="Exterior of Sharma Hotel Chail Inn with balcony rooms in Chail, Himachal Pradesh"
       >
         <GoldButton href="/contact#booking">Book Your Stay</GoldButton>
         <OutlineButton href={`https://wa.me/${HOTEL.whatsapp}`} target="_blank" tone="light">

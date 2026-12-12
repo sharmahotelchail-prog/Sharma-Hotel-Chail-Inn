@@ -35,13 +35,13 @@ import { HOTEL, telLink, waLink } from "@/lib/hotel";
 
 export function Welcome() {
   return (
-    <section id="about" className="bg-background py-24 lg:py-32">
+    <section id="about" className="bg-grain relative bg-background py-24 lg:py-32">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:gap-20 lg:px-10">
         <Reveal>
           <div className="zoom-media relative">
             <img
               src={exterior}
-              alt="Exterior of Sharma Hotel Chail with balcony rooms in Chail, Himachal Pradesh"
+              alt="Exterior of Sharma Hotel Chail Inn with balcony rooms in Chail, Himachal Pradesh"
               loading="lazy"
               className="aspect-4/5 w-full object-cover"
             />
@@ -58,7 +58,7 @@ export function Welcome() {
           <SectionHeading
             eyebrow="Welcome"
             title="Stay Close to the Mountains."
-            intro="Sharma Hotel Chail offers travellers a comfortable and peaceful stay in the scenic hills of Chail, with clean rooms, beautiful mountain views and friendly hospitality."
+            intro="Sharma Hotel Chail Inn offers travellers a comfortable and peaceful stay in the scenic hills of Chail, with clean rooms, beautiful mountain views and friendly hospitality."
           />
           <Reveal delay={0.15}>
             <ul className="mt-9 grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
@@ -125,9 +125,15 @@ export function Highlights() {
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {highlights.map((h, i) => (
             <Reveal key={h.title} delay={i * 0.07}>
-              <div className="card-lift h-full border border-border bg-card p-8">
+              <div className="card-lift group relative h-full border border-border bg-card p-8">
+                <span
+                  aria-hidden
+                  className="pointer-events-none absolute -top-16 -right-16 size-40 rounded-full bg-gold/10 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
+                />
                 <h.icon className="size-6 text-gold" strokeWidth={1.2} />
-                <h3 className="mt-6 text-2xl text-primary">{h.title}</h3>
+                <h3 className="mt-6 text-2xl text-primary transition-transform duration-500 group-hover:translate-x-1">
+                  {h.title}
+                </h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{h.text}</p>
               </div>
             </Reveal>
@@ -141,7 +147,7 @@ export function Highlights() {
 const rooms = [
   {
     image: roomDeluxe,
-    alt: "Spacious mountain-view room with private balcony at Sharma Hotel Chail",
+    alt: "Spacious mountain-view room with private balcony at Sharma Hotel Chail Inn",
     name: "Balcony Mountain-View Room",
     category: "Deluxe",
     price: "₹2,500–₹3,200",
@@ -152,7 +158,7 @@ const rooms = [
   },
   {
     image: roomFamily,
-    alt: "Family room with flat-screen TV and balcony access at Sharma Hotel Chail",
+    alt: "Family room with flat-screen TV and balcony access at Sharma Hotel Chail Inn",
     name: "Family Room",
     category: "Family",
     price: "Ask for price",
@@ -174,7 +180,7 @@ const rooms = [
   },
   {
     image: roomBalcony,
-    alt: "Cosy double room with garden and forest view at Sharma Hotel Chail",
+    alt: "Cosy double room with garden and forest view at Sharma Hotel Chail Inn",
     name: "Cosy Double Room",
     category: "Standard",
     price: "₹1,800–₹2,500",
@@ -456,7 +462,7 @@ export function Dining() {
             <div className="zoom-media">
               <img
                 src={restaurantHall}
-                alt="Wood-panelled restaurant hall at Sharma Hotel Chail"
+                alt="Wood-panelled restaurant hall at Sharma Hotel Chail Inn"
                 loading="lazy"
                 className="aspect-16/10 w-full object-cover"
               />
@@ -464,7 +470,7 @@ export function Dining() {
             <div className="zoom-media">
               <img
                 src={diningArea}
-                alt="Elegant indoor dining seating at Sharma Hotel Chail"
+                alt="Elegant indoor dining seating at Sharma Hotel Chail Inn"
                 loading="lazy"
                 className="aspect-16/9 w-full object-cover"
               />
