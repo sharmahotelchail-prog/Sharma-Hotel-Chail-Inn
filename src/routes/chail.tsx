@@ -14,15 +14,15 @@ export const Route = createFileRoute("/chail")({
       {
         name: "description",
         content:
-          "Discover Chail, Himachal Pradesh — pine forests, Chail Wildlife Sanctuary 500 m away, the heritage Chail Palace, mountain walks and quiet hill-town life around Sharma Hotel Chail.",
+          "Discover Chail, Himachal Pradesh — pine forests, Chail Wildlife Sanctuary 500 m away, the heritage Chail Palace, mountain walks and quiet hill-town life around Sharma Hotel Chail Inn.",
       },
-      { property: "og:title", content: "Explore Chail | Sharma Hotel Chail" },
+      { property: "og:title", content: "Explore Chail | Sharma Hotel Chail Inn" },
       {
         property: "og:description",
         content:
           "Pine forests, the Chail Wildlife Sanctuary and heritage Chail Palace — discover the quiet side of Chail.",
       },
-      { rel: "canonical", href: "https://sharmahotelchail.com/chail" },
+      { rel: "canonical", href: "https://www.sharmahotelchailinn.com/chail" },
     ],
   }),
   component: ChailPage,
@@ -36,7 +36,7 @@ function ChailPage() {
         title="Discover the Quiet Side of Chail."
         intro="A small hill town wrapped in deodar and pine, high above the noise — with the sanctuary and the old palace grounds close by."
         image={mountainHotel}
-        imageAlt="Chail Palace and Himalayan hillside near Sharma Hotel Chail"
+        imageAlt="Chail Palace and Himalayan hillside near Sharma Hotel Chail Inn"
       >
         <GoldButton href="/contact#booking">Book Your Stay</GoldButton>
         <OutlineButton href={HOTEL.mapsDirections} target="_blank" tone="light">

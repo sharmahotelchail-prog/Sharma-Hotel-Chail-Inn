@@ -5,7 +5,7 @@ import { SectionHeading } from "./primitives";
 
 const faqs = [
   {
-    q: "Is Sharma Hotel Chail family friendly?",
+    q: "Is Sharma Hotel Chail Inn family friendly?",
     a: "Yes, the property offers family-friendly rooms and facilities.",
   },
   {

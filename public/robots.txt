@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://sharmahotelchail.com/sitemap.xml
+Sitemap: https://www.sharmahotelchailinn.com/sitemap.xml

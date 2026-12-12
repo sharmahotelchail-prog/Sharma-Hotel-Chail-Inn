@@ -60,7 +60,7 @@ export function MapSection() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="strict-origin-when-cross-origin"
-                title="Sharma Hotel Chail location map"
+                title="Sharma Hotel Chail Inn location map"
               />
             </div>
           </Reveal>

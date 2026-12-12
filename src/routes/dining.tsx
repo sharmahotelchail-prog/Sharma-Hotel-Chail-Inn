@@ -10,20 +10,20 @@ export const Route = createFileRoute("/dining")({
   head: () => ({
     meta: [
       {
-        title: "Dining & Restaurant | Sharma Hotel Chail",
+        title: "Dining & Restaurant | Sharma Hotel Chail Inn",
       },
       {
         name: "description",
         content:
-          "On-site restaurant at Sharma Hotel Chail serving home-style meals, continental breakfast and vegetarian options, with room service available throughout your stay.",
+          "On-site restaurant at Sharma Hotel Chail Inn serving home-style meals, continental breakfast and vegetarian options, with room service available throughout your stay.",
       },
-      { property: "og:title", content: "Dining & Restaurant | Sharma Hotel Chail" },
+      { property: "og:title", content: "Dining & Restaurant | Sharma Hotel Chail Inn" },
       {
         property: "og:description",
         content:
           "Home-style meals, continental breakfast and vegetarian options at our on-site restaurant in Chail.",
       },
-      { rel: "canonical", href: "https://sharmahotelchail.com/dining" },
+      { rel: "canonical", href: "https://www.sharmahotelchailinn.com/dining" },
     ],
   }),
   component: DiningPage,
@@ -37,7 +37,7 @@ function DiningPage() {
         title="Warm Food. Mountain Mornings."
         intro="Fresh, home-style meals served through the day at our on-site restaurant, with plenty of vegetarian options on the table."
         image={restaurantHall}
-        imageAlt="Wood-panelled restaurant hall at Sharma Hotel Chail"
+        imageAlt="Wood-panelled restaurant hall at Sharma Hotel Chail Inn"
       >
         <GoldButton href="/contact#booking">Book Your Stay</GoldButton>
         <OutlineButton href={`https://wa.me/${HOTEL.whatsapp}`} target="_blank" tone="light">

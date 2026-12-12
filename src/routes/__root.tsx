@@ -18,8 +18,8 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "LodgingBusiness",
   name: HOTEL.name,
-  url: "https://sharmahotelchail.com/",
-  image: `https://sharmahotelchail.com${mountainHotel}`,
+  url: "https://www.sharmahotelchailinn.com/",
+  image: `https://www.sharmahotelchailinn.com${mountainHotel}`,
   priceRange: "₹1,800–₹3,200 per room per night",
   description:
     "A peaceful Himalayan boutique hotel in Chail, Himachal Pradesh with clean rooms, private mountain-view balconies, family-friendly facilities and warm hospitality.",
@@ -54,7 +54,7 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Is Sharma Hotel Chail family friendly?",
+      name: "Is Sharma Hotel Chail Inn family friendly?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes, the property offers family-friendly rooms and facilities.",
@@ -169,33 +169,33 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
-        title: "Sharma Hotel Chail | Mountain View Hotel in Chail, Himachal Pradesh",
+        title: "Sharma Hotel Chail Inn | Best Hotel in Chail, Himachal Pradesh",
       },
       {
         name: "description",
         content:
-          "Sharma Hotel Chail — a peaceful Himalayan boutique hotel in Chail, Himachal Pradesh. Clean rooms, private mountain-view balconies, family-friendly facilities, free Wi-Fi & parking. Near Chail Wildlife Sanctuary & Chail Palace.",
+          "Sharma Hotel Chail Inn — the best hotel in Chail, Himachal Pradesh for a peaceful Himalayan stay. Clean rooms, private mountain-view balconies, family-friendly facilities, free Wi-Fi & parking. Near Chail Wildlife Sanctuary & Chail Palace. Book on WhatsApp or call.",
       },
       { name: "author", content: HOTEL.name },
       {
         name: "keywords",
         content:
-          "Sharma Hotel Chail, Hotel in Chail Himachal Pradesh, Best Hotel in Chail, Hotel Near Chail Palace, Hotel Near Chail Wildlife Sanctuary, Mountain View Hotel Chail, Family Hotel in Chail, Hotel With Balcony in Chail",
+          "Sharma Hotel Chail Inn, Best Hotel in Chail, Hotel in Chail Himachal Pradesh, Best Hotel in Chail Himachal, Hotels in Chail, Hotel Near Chail Palace, Hotel Near Chail Wildlife Sanctuary, Mountain View Hotel Chail, Family Hotel in Chail, Hotel With Balcony in Chail, Budget Hotel in Chail, Chail Hotel Booking, Sharma Hotel Chail Inn",
       },
-      { property: "og:title", content: "Sharma Hotel Chail | Mountain View Hotel in Chail" },
+      { property: "og:title", content: "Sharma Hotel Chail Inn | Best Hotel in Chail, Himachal Pradesh" },
       {
         property: "og:description",
         content:
           "Comfortable rooms, private mountain-view balconies and warm hospitality in the hills of Chail, Himachal Pradesh.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: `https://sharmahotelchail.com${mountainHotel}` },
+      { property: "og:image", content: `https://www.sharmahotelchailinn.com${mountainHotel}` },
       { property: "og:locale", content: "en_IN" },
       { property: "og:site_name", content: HOTEL.name },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Sharma Hotel Chail | Mountain View Hotel in Chail",
+        content: "Sharma Hotel Chail Inn | Best Hotel in Chail, Himachal Pradesh",
       },
       {
         name: "twitter:description",

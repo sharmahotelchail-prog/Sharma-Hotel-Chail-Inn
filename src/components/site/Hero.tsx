@@ -9,10 +9,10 @@ import { defaultEnquiry, telLink } from "@/lib/hotel";
 import { WhatsAppIcon, PhoneIcon } from "./brand-icons";
 
 const slides = [
-  { src: mountainHotel, alt: "Himalayan valley view near Sharma Hotel Chail, Himachal Pradesh" },
-  { src: exterior, alt: "Exterior of Sharma Hotel Chail with balcony rooms in Chail" },
+  { src: mountainHotel, alt: "Himalayan valley view near Sharma Hotel Chail Inn, Himachal Pradesh" },
+  { src: exterior, alt: "Exterior of Sharma Hotel Chail Inn with balcony rooms in Chail" },
   { src: terraceView, alt: "Terrace overlooking the Himalayan valley at Chail" },
-  { src: roomBalcony, alt: "Private balcony with forest view at Sharma Hotel Chail" },
+  { src: roomBalcony, alt: "Private balcony with forest view at Sharma Hotel Chail Inn" },
 ];
 
 export function Hero() {

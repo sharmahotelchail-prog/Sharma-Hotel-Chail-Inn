@@ -9,20 +9,20 @@ export const Route = createFileRoute("/facilities")({
   head: () => ({
     meta: [
       {
-        title: "Facilities & Amenities | Sharma Hotel Chail",
+        title: "Facilities & Amenities | Sharma Hotel Chail Inn",
       },
       {
         name: "description",
         content:
-          "Hotel facilities in Chail — free Wi-Fi, free private parking, 24-hour front desk, room service, private bathrooms, flat-screen TVs, balconies and family rooms at Sharma Hotel Chail.",
+          "Hotel facilities in Chail — free Wi-Fi, free private parking, 24-hour front desk, room service, private bathrooms, flat-screen TVs, balconies and family rooms at Sharma Hotel Chail Inn.",
       },
-      { property: "og:title", content: "Facilities & Amenities | Sharma Hotel Chail" },
+      { property: "og:title", content: "Facilities & Amenities | Sharma Hotel Chail Inn" },
       {
         property: "og:description",
         content:
           "Free Wi-Fi, parking, 24-hour front desk, room service, balconies and family rooms in Chail.",
       },
-      { rel: "canonical", href: "https://sharmahotelchail.com/facilities" },
+      { rel: "canonical", href: "https://www.sharmahotelchailinn.com/facilities" },
     ],
   }),
   component: FacilitiesPage,
@@ -36,7 +36,7 @@ function FacilitiesPage() {
         title="Everything Taken Care Of."
         intro="From free Wi-Fi and parking to room service and 24-hour front desk — the small things that make a mountain stay easy."
         image={terraceView}
-        imageAlt="Open-air terrace with panoramic Himalayan valley views at Sharma Hotel Chail"
+        imageAlt="Open-air terrace with panoramic Himalayan valley views at Sharma Hotel Chail Inn"
       >
         <GoldButton href="/contact#booking">Book Your Stay</GoldButton>
         <OutlineButton href={`https://wa.me/${HOTEL.whatsapp}`} target="_blank" tone="light">
