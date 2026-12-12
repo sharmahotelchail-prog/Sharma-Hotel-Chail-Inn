@@ -18,6 +18,7 @@ import { Testimonials } from "@/components/site/Testimonials";
 import { FAQ } from "@/components/site/FAQ";
 import { Booking } from "@/components/site/Booking";
 import { MapSection } from "@/components/site/MapSection";
+import { Sparkles } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -72,11 +73,46 @@ function StayHighlights() {
   );
 }
 
+function GoldMarquee() {
+  const items = [
+    "Mountain Views",
+    "Private Balconies",
+    "Family Rooms",
+    "On-Site Dining",
+    "Free Wi-Fi",
+    "Free Parking",
+    "Near Chail Sanctuary",
+  ];
+  return (
+    <div
+      aria-hidden
+      className="gold-frame relative z-10 overflow-hidden border-y border-gold/40 py-3.5"
+    >
+      <div className="marquee-track gap-10 pr-10">
+        {[0, 1].map((copy) => (
+          <div key={copy} className="flex shrink-0 items-center gap-10">
+            {items.map((item) => (
+              <span
+                key={`${copy}-${item}`}
+                className="flex items-center gap-10 text-[0.65rem] font-medium uppercase tracking-[0.3em] whitespace-nowrap text-charcoal"
+              >
+                {item}
+                <Sparkles className="size-3.5 text-charcoal/60" />
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function Index() {
   return (
     <SiteLayout>
       <Hero />
       <StayHighlights />
+      <GoldMarquee />
       <Welcome />
       <Highlights />
       <Rooms />

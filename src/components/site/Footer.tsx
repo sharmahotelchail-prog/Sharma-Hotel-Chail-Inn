@@ -6,8 +6,12 @@ import { WhatsAppIcon, PhoneIcon } from "./brand-icons";
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-ivory">
-      <div className="mx-auto max-w-7xl px-5 py-16 lg:px-10">
+    <footer className="bg-grain relative overflow-hidden bg-primary text-ivory">
+      <div
+        aria-hidden
+        className="animate-glow pointer-events-none absolute -top-40 left-1/2 h-96 w-[60rem] -translate-x-1/2 rounded-full bg-gold/20 blur-[120px]"
+      />
+      <div className="relative mx-auto max-w-7xl px-5 py-16 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr_1fr]">
           <div>
             <span className="block font-[family-name:var(--font-display)] text-xl tracking-[0.18em] text-ivory">

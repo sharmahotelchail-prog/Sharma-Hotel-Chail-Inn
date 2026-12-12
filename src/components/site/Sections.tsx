@@ -35,7 +35,7 @@ import { HOTEL, telLink, waLink } from "@/lib/hotel";
 
 export function Welcome() {
   return (
-    <section id="about" className="bg-background py-24 lg:py-32">
+    <section id="about" className="bg-grain relative bg-background py-24 lg:py-32">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:gap-20 lg:px-10">
         <Reveal>
           <div className="zoom-media relative">
@@ -125,9 +125,15 @@ export function Highlights() {
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {highlights.map((h, i) => (
             <Reveal key={h.title} delay={i * 0.07}>
-              <div className="card-lift h-full border border-border bg-card p-8">
+              <div className="card-lift group relative h-full border border-border bg-card p-8">
+                <span
+                  aria-hidden
+                  className="pointer-events-none absolute -top-16 -right-16 size-40 rounded-full bg-gold/10 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
+                />
                 <h.icon className="size-6 text-gold" strokeWidth={1.2} />
-                <h3 className="mt-6 text-2xl text-primary">{h.title}</h3>
+                <h3 className="mt-6 text-2xl text-primary transition-transform duration-500 group-hover:translate-x-1">
+                  {h.title}
+                </h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{h.text}</p>
               </div>
             </Reveal>
