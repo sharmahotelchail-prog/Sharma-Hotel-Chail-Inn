@@ -36,6 +36,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.sharmahotelchailinn.com/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.sharmahotelchailinn.com/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -56,8 +61,18 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.sharmahotelchailinn.com/contact</loc>
+    <loc>https://www.sharmahotelchailinn.com/blog/things-to-do-in-chail</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog/chail-in-december-and-january-snowfall-guide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sharmahotelchailinn.com/blog/where-to-stay-in-chail-hotels-guide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

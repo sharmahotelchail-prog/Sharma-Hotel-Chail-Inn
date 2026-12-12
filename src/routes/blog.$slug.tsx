@@ -4,6 +4,12 @@ import { SiteLayout } from "@/components/site/PageChrome";
 import { Reveal, GoldButton, OutlineButton } from "@/components/site/primitives";
 import { blogPosts } from "@/lib/blog";
 import { HOTEL, defaultEnquiry } from "@/lib/hotel";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 export const Route = createFileRoute("/blog/$slug")({
   head: ({ params }: { params: { slug: string } }) => {
@@ -47,6 +53,18 @@ export const Route = createFileRoute("/blog/$slug")({
                 author: { "@type": "Organization", name: HOTEL.name },
                 publisher: { "@type": "Organization", name: HOTEL.name },
                 mainEntityOfPage: `https://www.sharmahotelchailinn.com/blog/${post.slug}`,
+              }),
+            },
+            {
+              type: "application/ld+json",
+              children: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: post.faq.map((f) => ({
+                  "@type": "Question",
+                  name: f.q,
+                  acceptedAnswer: { "@type": "Answer", text: f.a },
+                })),
               }),
             },
           ]
@@ -136,6 +154,25 @@ function BlogPostPage() {
                 </section>
               </Reveal>
             ))}
+
+            <Reveal>
+              <section className="mt-16">
+                <p className="eyebrow">Common Questions</p>
+                <h2 className="mt-3 text-3xl text-primary">Frequently Asked Questions</h2>
+                <Accordion type="single" collapsible className="mt-8">
+                  {post.faq.map((f) => (
+                    <AccordionItem key={f.q} value={f.q} className="border-border">
+                      <AccordionTrigger className="text-left text-lg font-[family-name:var(--font-display)] text-primary hover:text-gold hover:no-underline">
+                        {f.q}
+                      </AccordionTrigger>
+                      <AccordionContent className="text-sm leading-relaxed text-muted-foreground">
+                        {f.a}
+                      </AccordionContent>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+              </section>
+            </Reveal>
 
             <Reveal>
               <aside className="mt-16 border border-gold/30 bg-secondary p-8 sm:p-10">
