@@ -39,7 +39,7 @@ export function Navbar() {
         style={{ scaleX: progress }}
         className="absolute inset-x-0 bottom-0 h-px origin-left bg-gold"
       />
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-10">
+      <div className="relative z-50 mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3.5 lg:px-6 xl:px-10">
         <Link to="/" className="flex items-center gap-3 leading-tight">
           <img
             src="/favicon.png"
@@ -54,13 +54,13 @@ export function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-6">
           {navLinks.map((l) => (
             <Link
               key={l.href}
               to={l.href}
               className={cn(
-                "text-[0.7rem] uppercase tracking-[0.2em] transition-colors hover:text-gold",
+                "text-[0.62rem] uppercase tracking-[0.12em] transition-colors whitespace-nowrap hover:text-gold xl:text-[0.68rem] xl:tracking-[0.18em]",
                 pathname === l.href ? "text-gold" : "text-ivory/80",
               )}
             >
@@ -83,7 +83,7 @@ export function Navbar() {
           type="button"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
-          className="text-ivory lg:hidden"
+          className="flex size-11 items-center justify-center text-ivory lg:hidden"
         >
           {open ? <X className="size-6" /> : <Menu className="size-6" />}
         </button>
