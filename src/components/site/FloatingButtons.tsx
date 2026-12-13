@@ -15,7 +15,7 @@ export function FloatingButtons() {
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.6, duration: 0.4 }}
-        className="fixed right-4 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-50 flex size-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-110 lg:right-6 lg:bottom-6 lg:size-14"
+        className="fixed right-4 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-[80] flex size-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_8px_24px_-6px_rgba(37,211,102,0.7)] transition-transform hover:scale-110 lg:right-6 lg:bottom-6 lg:size-14"
       >
         <WhatsAppIcon className="size-6 lg:size-7" />
       </motion.a>

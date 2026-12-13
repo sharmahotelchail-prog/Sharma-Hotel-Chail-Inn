@@ -83,7 +83,7 @@ export function Navbar() {
           type="button"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
-          className="flex size-11 items-center justify-center text-ivory lg:hidden"
+          className="relative z-[70] flex size-11 shrink-0 items-center justify-center text-ivory lg:hidden"
         >
           {open ? <X className="size-6" /> : <Menu className="size-6" />}
         </button>
@@ -95,9 +95,9 @@ export function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 top-0 z-40 bg-primary pt-20 lg:hidden"
+            className="fixed inset-0 z-40 h-dvh w-screen max-w-none overflow-y-auto overscroll-contain bg-primary px-0 pt-20 pb-32 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:hidden"
           >
-            <nav className="mt-2 flex flex-col gap-1 px-7">
+            <nav className="mt-1 flex flex-col gap-0 px-6">
               {navLinks.map((l, i) => (
                 <motion.div
                   key={l.href}
@@ -108,7 +108,7 @@ export function Navbar() {
                   <Link
                     to={l.href}
                     className={cn(
-                      "block border-b border-ivory/10 py-4 font-[family-name:var(--font-display)] text-3xl transition-colors hover:text-gold",
+                      "block border-b border-ivory/10 py-2.5 font-[family-name:var(--font-display)] text-2xl leading-tight transition-colors hover:text-gold",
                       pathname === l.href ? "text-gold" : "text-ivory",
                     )}
                   >
