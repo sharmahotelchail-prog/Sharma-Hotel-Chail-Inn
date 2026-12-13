@@ -50,7 +50,7 @@ export function Navbar() {
             <span className="block font-['Playfair_Display',serif] text-lg font-semibold tracking-[0.14em] text-ivory sm:text-xl">
               SHARMA HOTEL
             </span>
-            <span className="block text-[0.65rem] font-medium tracking-[0.45em] text-gold">CHAIL</span>
+            <span className="block text-[0.65rem] font-medium tracking-[0.45em] text-gold">CHAIL INN</span>
           </div>
         </Link>
 

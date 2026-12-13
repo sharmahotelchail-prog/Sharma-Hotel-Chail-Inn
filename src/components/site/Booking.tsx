@@ -4,7 +4,7 @@ import { Reveal, SectionHeading, OutlineButton } from "./primitives";
 import { HOTEL, telLink, waLink } from "@/lib/hotel";
 
 const field =
-  "w-full border border-border bg-card px-4 py-3.5 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-gold";
+  "w-full rounded-xl border border-border bg-card px-4 py-3.5 text-sm text-foreground outline-none transition-all placeholder:text-muted-foreground/70 focus:border-gold focus:ring-2 focus:ring-gold/30";
 const label = "block text-[0.65rem] uppercase tracking-[0.22em] text-muted-foreground";
 
 export function Booking() {
@@ -104,7 +104,10 @@ export function Booking() {
         </div>
 
         <Reveal delay={0.1}>
-          <form onSubmit={submit} className="border border-border bg-secondary p-7 sm:p-10">
+          <form
+            onSubmit={submit}
+            className="rounded-2xl border border-border bg-secondary p-7 shadow-[0_24px_70px_-40px_oklch(0.2_0.015_70/0.5)] sm:p-10"
+          >
             <h3 className="text-3xl text-primary">Enquiry Form</h3>
             <p className="mt-2 text-sm text-muted-foreground">
               Fill in your details — the form opens WhatsApp with your request ready to send.
@@ -205,7 +208,7 @@ export function Booking() {
             </div>
             <button
               type="submit"
-              className="mt-8 flex w-full items-center justify-center gap-2 bg-gold px-8 py-4 text-[0.7rem] font-medium uppercase tracking-[0.24em] text-charcoal transition-colors hover:bg-gold-soft"
+              className="mt-8 flex w-full items-center justify-center gap-2 rounded-full bg-gold px-8 py-4 text-[0.7rem] font-medium uppercase tracking-[0.24em] text-charcoal transition-all hover:-translate-y-0.5 hover:bg-gold-soft hover:shadow-[0_14px_34px_-14px_oklch(0.8_0.1_85/0.7)]"
             >
               <MessageCircle className="size-4" /> Send on WhatsApp
             </button>

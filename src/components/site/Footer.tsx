@@ -17,7 +17,7 @@ export function Footer() {
             <span className="block font-[family-name:var(--font-display)] text-xl tracking-[0.18em] text-ivory">
               SHARMA HOTEL
             </span>
-            <span className="block text-[0.6rem] tracking-[0.5em] text-gold">CHAIL</span>
+            <span className="block text-[0.6rem] tracking-[0.5em] text-gold">CHAIL INN</span>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-ivory/70">
               A peaceful Himalayan boutique stay in Chail, Himachal Pradesh — clean rooms, private
               balconies, mountain views and warm hospitality.

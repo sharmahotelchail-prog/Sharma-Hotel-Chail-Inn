@@ -35,10 +35,10 @@ export function FloatingButtons() {
       </AnimatePresence>
 
       {/* Mobile sticky bottom bar */}
-      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-border bg-background/95 backdrop-blur-md lg:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-border bg-card/95 shadow-[0_-12px_30px_-20px_oklch(0.2_0.015_70/0.4)] backdrop-blur-md lg:hidden pb-[env(safe-area-inset-bottom)]">
         <a
           href={telLink}
-          className="flex flex-col items-center gap-1 py-3 text-xs text-primary transition-colors hover:text-gold"
+          className="flex flex-col items-center gap-1 py-3 text-[0.68rem] uppercase tracking-[0.12em] text-primary transition-colors active:text-gold"
         >
           <PhoneIcon className="size-5 text-gold" />
           Call
@@ -47,16 +47,16 @@ export function FloatingButtons() {
           href={defaultEnquiry}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-col items-center gap-1 border-x border-border py-3 text-xs text-primary transition-colors hover:text-gold"
+          className="flex flex-col items-center gap-1 border-x border-border py-3 text-[0.68rem] uppercase tracking-[0.12em] text-primary transition-colors active:text-gold"
         >
           <WhatsAppIcon className="size-5 text-gold" />
           WhatsApp
         </a>
         <a
           href="/contact#booking"
-          className="flex flex-col items-center gap-1 py-3 text-xs text-charcoal transition-colors hover:bg-gold-soft"
+          className="flex flex-col items-center gap-1 bg-gold py-3 text-[0.68rem] font-medium uppercase tracking-[0.12em] text-charcoal transition-colors active:bg-gold-soft"
         >
-          <Calendar className="size-5 text-gold" strokeWidth={1.3} />
+          <Calendar className="size-5" strokeWidth={1.3} />
           Book Now
         </a>
       </div>
