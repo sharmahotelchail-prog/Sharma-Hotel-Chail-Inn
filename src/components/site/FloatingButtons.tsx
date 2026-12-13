@@ -27,9 +27,9 @@ export function FloatingButtons() {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.8 }}
-            className="fixed bottom-6 right-6 z-40 flex size-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-110"
+            className="fixed right-4 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-50 flex size-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-110 lg:right-6 lg:bottom-6 lg:size-14"
           >
-            <WhatsAppIcon className="size-7" />
+            <WhatsAppIcon className="size-6 lg:size-7" />
           </motion.a>
         ) : null}
       </AnimatePresence>
