@@ -50,17 +50,19 @@ export function Navbar() {
             <span className="block font-['Playfair_Display',serif] text-lg font-semibold tracking-[0.14em] text-ivory sm:text-xl">
               SHARMA HOTEL
             </span>
-            <span className="block text-[0.65rem] font-medium tracking-[0.45em] text-gold">CHAIL INN</span>
+            <span className="block text-[0.65rem] font-medium tracking-[0.45em] text-gold">
+              CHAIL INN
+            </span>
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-4 lg:flex xl:gap-6">
+        <nav className="hidden items-center gap-4 xl:flex 2xl:gap-6">
           {navLinks.map((l) => (
             <Link
               key={l.href}
               to={l.href}
               className={cn(
-                "text-[0.62rem] uppercase tracking-[0.12em] transition-colors whitespace-nowrap hover:text-gold xl:text-[0.68rem] xl:tracking-[0.18em]",
+                "text-[0.62rem] uppercase tracking-[0.12em] transition-colors whitespace-nowrap hover:text-gold 2xl:text-[0.68rem] 2xl:tracking-[0.18em]",
                 pathname === l.href ? "text-gold" : "text-ivory/80",
               )}
             >
@@ -69,7 +71,7 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden xl:block">
           <a
             href="/contact#booking"
             className="group relative inline-flex items-center overflow-hidden rounded-full bg-gold px-6 py-3 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-charcoal transition-all hover:-translate-y-0.5 hover:shadow-[0_12px_30px_-12px_oklch(0.77_0.1_78/0.6)]"
@@ -83,7 +85,7 @@ export function Navbar() {
           type="button"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
-          className="relative z-[70] flex size-11 shrink-0 items-center justify-center text-ivory lg:hidden"
+          className="relative z-[70] flex size-11 shrink-0 items-center justify-center text-ivory xl:hidden"
         >
           {open ? <X className="size-6" /> : <Menu className="size-6" />}
         </button>
@@ -95,7 +97,7 @@ export function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-40 h-dvh w-screen max-w-none overflow-y-auto overscroll-contain bg-primary px-0 pt-20 pb-32 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:hidden"
+            className="fixed inset-0 z-40 h-dvh w-screen max-w-none overflow-y-auto overscroll-contain bg-primary px-0 pt-20 pb-32 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden xl:hidden"
           >
             <nav className="mt-1 flex flex-col gap-0 px-6">
               {navLinks.map((l, i) => (

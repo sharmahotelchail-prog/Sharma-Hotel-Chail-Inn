@@ -17,9 +17,7 @@ export const Route = createFileRoute("/blog/$slug")({
     return {
       meta: [
         {
-          title: post
-            ? `${post.title} | Sharma Hotel Chail Inn`
-            : "Blog | Sharma Hotel Chail Inn",
+          title: post ? `${post.title} | Sharma Hotel Chail Inn` : "Blog | Sharma Hotel Chail Inn",
         },
         {
           name: "description",
@@ -31,7 +29,9 @@ export const Route = createFileRoute("/blog/$slug")({
         },
         {
           property: "og:title",
-          content: post ? `${post.title} | Sharma Hotel Chail Inn` : "Blog | Sharma Hotel Chail Inn",
+          content: post
+            ? `${post.title} | Sharma Hotel Chail Inn`
+            : "Blog | Sharma Hotel Chail Inn",
         },
         { property: "og:description", content: post?.description ?? "" },
         { property: "og:type", content: "article" },

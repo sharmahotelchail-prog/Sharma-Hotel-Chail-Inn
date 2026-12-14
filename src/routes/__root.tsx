@@ -182,7 +182,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Sharma Hotel Chail Inn, Best Hotel in Chail, Hotel in Chail Himachal Pradesh, Best Hotel in Chail Himachal, Hotels in Chail, Hotel Near Chail Palace, Hotel Near Chail Wildlife Sanctuary, Mountain View Hotel Chail, Family Hotel in Chail, Hotel With Balcony in Chail, Budget Hotel in Chail, Chail Hotel Booking, Sharma Hotel Chail Inn",
       },
-      { property: "og:title", content: "Sharma Hotel Chail Inn | Best Hotel in Chail, Himachal Pradesh" },
+      {
+        property: "og:title",
+        content: "Sharma Hotel Chail Inn | Best Hotel in Chail, Himachal Pradesh",
+      },
       {
         property: "og:description",
         content:

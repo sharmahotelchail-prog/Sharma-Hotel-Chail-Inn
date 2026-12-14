@@ -9,7 +9,10 @@ import { defaultEnquiry, telLink } from "@/lib/hotel";
 import { WhatsAppIcon, PhoneIcon } from "./brand-icons";
 
 const slides = [
-  { src: mountainHotel, alt: "Himalayan valley view near Sharma Hotel Chail Inn, Himachal Pradesh" },
+  {
+    src: mountainHotel,
+    alt: "Himalayan valley view near Sharma Hotel Chail Inn, Himachal Pradesh",
+  },
   { src: exterior, alt: "Exterior of Sharma Hotel Chail Inn with balcony rooms in Chail" },
   { src: terraceView, alt: "Terrace overlooking the Himalayan valley at Chail" },
   { src: roomBalcony, alt: "Private balcony with forest view at Sharma Hotel Chail Inn" },
@@ -73,11 +76,11 @@ export function Hero() {
           initial={{ opacity: 0, y: 22 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.65 }}
-          className="mt-10 flex flex-wrap gap-3"
+          className="mt-10 grid w-full max-w-2xl gap-3 sm:flex sm:flex-wrap"
         >
           <a
             href="#booking"
-            className="group relative inline-flex min-h-12 items-center overflow-hidden rounded-full bg-gold px-8 py-4 text-[0.7rem] font-medium uppercase tracking-[0.16em] text-charcoal shadow-lg transition-all hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+            className="group relative inline-flex min-h-12 w-full items-center justify-center overflow-hidden rounded-full bg-gold px-8 py-4 text-[0.7rem] font-medium uppercase tracking-[0.16em] text-charcoal shadow-lg transition-all hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold sm:w-auto"
           >
             <span className="gold-frame absolute inset-0 translate-y-full transition-transform duration-500 group-hover:translate-y-0" />
             <span className="relative">Book Your Stay</span>
@@ -86,13 +89,13 @@ export function Hero() {
             href={defaultEnquiry}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-12 items-center gap-2 rounded-full border border-ivory/55 px-8 py-4 text-[0.7rem] uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-ivory hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-ivory/55 px-8 py-4 text-[0.7rem] uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-ivory hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold sm:w-auto"
           >
             <WhatsAppIcon className="size-4" /> WhatsApp Us
           </a>
           <a
             href={telLink}
-            className="inline-flex min-h-12 items-center gap-2 rounded-full border border-ivory/55 px-8 py-4 text-[0.7rem] uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-ivory hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-ivory/55 px-8 py-4 text-[0.7rem] uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-ivory hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold sm:w-auto"
           >
             <PhoneIcon className="size-4" /> Call Now
           </a>
@@ -102,7 +105,7 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2 }}
-          className="mt-14 flex gap-2.5"
+          className="mt-10 flex gap-2.5 sm:mt-14"
         >
           {slides.map((_, i) => (
             <button

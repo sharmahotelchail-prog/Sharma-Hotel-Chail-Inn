@@ -71,7 +71,7 @@ export function SectionHeading({
 }
 
 const base =
-  "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-7 py-3.5 text-[0.7rem] font-medium uppercase tracking-[0.16em] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold";
+  "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-7 py-3.5 text-[0.7rem] font-medium uppercase tracking-[0.16em] shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold";
 
 export function GoldButton({
   href,
@@ -141,7 +141,7 @@ export function ContactActions({
       )}`
     : defaultEnquiry;
   return (
-    <div className="flex flex-wrap gap-3">
+    <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
       <GoldButton href="/contact#booking">Book Your Stay</GoldButton>
       <OutlineButton href={wa} target="_blank" tone={tone}>
         <WhatsAppIcon className="size-3.5" /> WhatsApp

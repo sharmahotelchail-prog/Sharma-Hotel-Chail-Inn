@@ -132,12 +132,26 @@
   }
 
   body {
+    overflow-x: hidden;
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-charcoal);
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
   }
 
   h1,
@@ -167,6 +181,13 @@
     margin-top: 1rem;
     background: var(--color-gold);
   }
+}
+
+@utility whatsapp-float {
+  z-index: 2147483000 !important;
+  isolation: isolate;
+  pointer-events: auto;
+  visibility: visible;
 }
 
 @utility card-lift {

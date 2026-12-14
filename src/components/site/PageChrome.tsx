@@ -10,7 +10,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     <>
       <WelcomeSplash />
       <Navbar />
-      <main className="pb-16 lg:pb-0">{children}</main>
+      <main className="pb-[calc(5rem+env(safe-area-inset-bottom))] xl:pb-0">{children}</main>
       <Footer />
       <FloatingButtons />
     </>
