@@ -40,10 +40,8 @@ export function Navbar() {
       />
       <div
         className={cn(
-          "relative z-50 mx-3 mt-3 flex max-w-7xl items-center justify-between gap-3 rounded-2xl border px-3 py-2.5 backdrop-blur-xl transition-all duration-500 xl:mx-auto xl:mt-0 xl:rounded-none xl:border-0 xl:px-6 xl:py-4 2xl:px-10",
-          scrolled || open
-            ? "border-gold/20 bg-charcoal/90 shadow-[0_16px_40px_-28px_black]"
-            : "border-ivory/20 bg-charcoal/45",
+          "relative z-50 mx-0 mt-0 flex w-full max-w-none items-center justify-between gap-3 border-b border-ivory/10 px-4 py-3 backdrop-blur-xl transition-all duration-500 xl:mx-auto xl:mt-0 xl:max-w-7xl xl:border-0 xl:px-6 xl:py-4 2xl:px-10",
+          scrolled || open ? "bg-charcoal/95 shadow-[0_16px_40px_-28px_black]" : "bg-charcoal/75",
         )}
       >
         <Link to="/" className="group flex min-w-0 items-center gap-2.5 leading-none">

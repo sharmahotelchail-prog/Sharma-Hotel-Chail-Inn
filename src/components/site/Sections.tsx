@@ -203,46 +203,54 @@ export function Rooms() {
         <div className="mt-14 grid gap-8 lg:grid-cols-2">
           {rooms.map((room, i) => (
             <Reveal key={room.name} delay={i * 0.08}>
-              <article className="card-lift h-full border border-border bg-card">
-                <div className="zoom-media">
+              <article className="card-lift group flex h-full flex-col border border-border bg-card">
+                <div className="zoom-media relative rounded-none">
                   <img
                     src={room.image}
                     alt={room.alt}
                     loading="lazy"
                     className="aspect-16/11 w-full object-cover"
                   />
+                  <span className="absolute left-5 top-5 rounded-full border border-ivory/35 bg-charcoal/75 px-3 py-1.5 text-[0.6rem] font-medium uppercase tracking-[0.22em] text-ivory backdrop-blur-md">
+                    {room.category}
+                  </span>
                 </div>
-                <div className="p-8">
-                  <div className="mb-4 flex flex-wrap items-end justify-between gap-4">
-                    <div>
-                      <p className="eyebrow text-primary">{room.category} room</p>
-                      <h3 className="mt-1 text-3xl text-primary">{room.name}</h3>
+                <div className="flex flex-1 flex-col p-6 sm:p-8">
+                  <div className="flex flex-wrap items-start justify-between gap-5">
+                    <div className="min-w-0">
+                      <p className="eyebrow">Stay category</p>
+                      <h3 className="mt-2 max-w-md text-2xl leading-tight text-primary sm:text-3xl">
+                        {room.name}
+                      </h3>
                     </div>
-                    <div className="rounded-xl bg-secondary px-4 py-3 sm:text-right">
+                    <div className="shrink-0 border-l border-gold/50 pl-4 sm:text-right">
+                      <p className="text-[0.58rem] uppercase tracking-[0.2em] text-muted-foreground">
+                        {room.priceOnRequest ? "Rates" : "From"}
+                      </p>
                       <p
                         className={
                           room.priceOnRequest
-                            ? "text-sm font-semibold text-primary"
-                            : "text-lg font-semibold leading-tight text-primary"
+                            ? "mt-1 text-sm font-semibold text-primary"
+                            : "mt-1 text-lg font-semibold leading-tight text-primary"
                         }
                       >
                         {room.price}
                       </p>
-                      <p className="mt-1 text-xs text-muted-foreground">{room.priceNote}</p>
+                      <p className="mt-1 text-[0.68rem] text-muted-foreground">{room.priceNote}</p>
                     </div>
                   </div>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{room.text}</p>
-                  <ul className="mt-5 flex flex-wrap gap-2">
+                  <p className="mt-6 max-w-xl text-sm leading-relaxed text-muted-foreground">
+                    {room.text}
+                  </p>
+                  <ul className="mt-6 grid grid-cols-2 gap-x-4 gap-y-3 border-y border-border py-5">
                     {room.features.map((f) => (
-                      <li
-                        key={f}
-                        className="border border-border px-3 py-1.5 text-[0.65rem] uppercase tracking-[0.14em] text-muted-foreground"
-                      >
+                      <li key={f} className="flex items-center gap-2 text-xs text-muted-foreground">
+                        <span className="size-1.5 shrink-0 rotate-45 bg-gold" />
                         {f}
                       </li>
                     ))}
                   </ul>
-                  <div className="mt-7 flex flex-wrap gap-3">
+                  <div className="mt-auto flex flex-wrap gap-2.5 pt-7">
                     <GoldButton href="/contact#booking" className="px-5 py-3">
                       Book This Room
                     </GoldButton>
