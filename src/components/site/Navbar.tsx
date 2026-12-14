@@ -32,28 +32,36 @@ export function Navbar() {
         scrolled && !open
           ? "bg-charcoal/80 shadow-[0_18px_50px_-30px_black] backdrop-blur-xl"
           : "bg-transparent",
-        open && "bg-primary",
       )}
     >
       <motion.div
         style={{ scaleX: progress }}
         className="absolute inset-x-0 bottom-0 h-px origin-left bg-gold"
       />
-      <div className="relative z-50 mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3.5 lg:px-6 xl:px-10">
-        <Link to="/" className="flex items-center gap-3 leading-tight">
-          <img
-            src="/favicon.png"
-            alt={HOTEL.name}
-            className="size-13 rounded-full object-cover sm:size-14"
-          />
-          <div>
-            <span className="block font-['Playfair_Display',serif] text-lg font-semibold tracking-[0.14em] text-ivory sm:text-xl">
+      <div
+        className={cn(
+          "relative z-50 mx-3 mt-3 flex max-w-7xl items-center justify-between gap-3 rounded-2xl border px-3 py-2.5 backdrop-blur-xl transition-all duration-500 xl:mx-auto xl:mt-0 xl:rounded-none xl:border-0 xl:px-6 xl:py-4 2xl:px-10",
+          scrolled || open
+            ? "border-gold/20 bg-charcoal/90 shadow-[0_16px_40px_-28px_black]"
+            : "border-ivory/20 bg-charcoal/45",
+        )}
+      >
+        <Link to="/" className="group flex min-w-0 items-center gap-2.5 leading-none">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-gold/60 bg-charcoal/80 p-1 shadow-[0_0_0_3px_oklch(0.8_0.1_85/0.08)] transition-transform duration-300 group-hover:scale-105 sm:size-11 xl:size-12">
+            <img
+              src="/favicon.png"
+              alt={HOTEL.name}
+              className="size-full rounded-full object-cover"
+            />
+          </span>
+          <span className="min-w-0">
+            <span className="block truncate font-[family-name:var(--font-display)] text-[0.88rem] font-semibold tracking-[0.16em] text-ivory sm:text-base xl:text-lg">
               SHARMA HOTEL
             </span>
-            <span className="block text-[0.65rem] font-medium tracking-[0.45em] text-gold">
+            <span className="mt-1 block text-[0.52rem] font-medium tracking-[0.42em] text-gold sm:text-[0.58rem]">
               CHAIL INN
             </span>
-          </div>
+          </span>
         </Link>
 
         <nav className="hidden items-center gap-4 xl:flex 2xl:gap-6">
@@ -62,7 +70,7 @@ export function Navbar() {
               key={l.href}
               to={l.href}
               className={cn(
-                "text-[0.62rem] uppercase tracking-[0.12em] transition-colors whitespace-nowrap hover:text-gold 2xl:text-[0.68rem] 2xl:tracking-[0.18em]",
+                "whitespace-nowrap text-[0.62rem] uppercase tracking-[0.12em] transition-colors hover:text-gold 2xl:text-[0.68rem] 2xl:tracking-[0.18em]",
                 pathname === l.href ? "text-gold" : "text-ivory/80",
               )}
             >
@@ -85,7 +93,7 @@ export function Navbar() {
           type="button"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
-          className="relative z-[70] flex size-11 shrink-0 items-center justify-center text-ivory xl:hidden"
+          className="relative z-[70] flex size-10 shrink-0 items-center justify-center rounded-xl border border-ivory/15 bg-ivory/5 text-ivory transition-colors hover:border-gold/50 hover:bg-gold hover:text-charcoal xl:hidden"
         >
           {open ? <X className="size-6" /> : <Menu className="size-6" />}
         </button>
@@ -97,9 +105,10 @@ export function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-40 h-dvh w-screen max-w-none overflow-y-auto overscroll-contain bg-primary px-0 pt-20 pb-32 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden xl:hidden"
+            className="fixed inset-0 z-40 h-dvh w-screen max-w-none overflow-y-auto overscroll-contain bg-charcoal px-0 pt-24 pb-32 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden xl:hidden"
           >
-            <nav className="mt-1 flex flex-col gap-0 px-6">
+            <div className="mx-6 mb-5 h-px bg-gradient-to-r from-gold/70 via-gold/20 to-transparent" />
+            <nav className="flex flex-col gap-0 px-6">
               {navLinks.map((l, i) => (
                 <motion.div
                   key={l.href}
@@ -110,7 +119,7 @@ export function Navbar() {
                   <Link
                     to={l.href}
                     className={cn(
-                      "block border-b border-ivory/10 py-2.5 font-[family-name:var(--font-display)] text-2xl leading-tight transition-colors hover:text-gold",
+                      "block border-b border-ivory/10 py-3 font-[family-name:var(--font-display)] text-2xl leading-tight transition-colors hover:pl-2 hover:text-gold",
                       pathname === l.href ? "text-gold" : "text-ivory",
                     )}
                   >
@@ -131,13 +140,13 @@ export function Navbar() {
                   href={defaultEnquiry}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 border border-ivory/40 py-3.5 text-[0.7rem] uppercase tracking-[0.2em] text-ivory"
+                  className="flex items-center justify-center gap-2 border border-ivory/40 py-3.5 text-[0.7rem] uppercase tracking-[0.2em] text-ivory transition-colors hover:border-gold hover:text-gold"
                 >
                   <WhatsAppIcon className="size-4" /> WhatsApp
                 </a>
                 <a
                   href={telLink}
-                  className="flex items-center justify-center gap-2 border border-ivory/40 py-3.5 text-[0.7rem] uppercase tracking-[0.2em] text-ivory"
+                  className="flex items-center justify-center gap-2 border border-ivory/40 py-3.5 text-[0.7rem] uppercase tracking-[0.2em] text-ivory transition-colors hover:border-gold hover:text-gold"
                 >
                   <PhoneIcon className="size-4" /> Call
                 </a>
