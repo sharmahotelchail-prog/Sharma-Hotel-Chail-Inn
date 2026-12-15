@@ -19,6 +19,7 @@ import { FAQ } from "@/components/site/FAQ";
 import { Booking } from "@/components/site/Booking";
 import { MapSection } from "@/components/site/MapSection";
 import { Sparkles } from "lucide-react";
+import { Reveal, GoldButton } from "@/components/site/primitives";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -29,13 +30,16 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Looking for the best hotel in Chail? Sharma Hotel Chail Inn offers comfortable rooms, balcony and mountain views, family-friendly stays, on-site dining and easy booking by phone or WhatsApp. Near Chail Wildlife Sanctuary & Chail Palace.",
+          "Sharma Hotel Chail Inn — rated among the best hotels in Chail, Himachal Pradesh. Clean rooms with private mountain-view balconies, family rooms, on-site dining, free Wi-Fi & parking. Near Chail Palace & Wildlife Sanctuary. Book direct on WhatsApp or call.",
       },
-      { property: "og:title", content: "Sharma Hotel Chail Inn | A Peaceful Stay in the Hills" },
+      {
+        property: "og:title",
+        content: "Sharma Hotel Chail Inn | Best Hotel in Chail, Himachal Pradesh",
+      },
       {
         property: "og:description",
         content:
-          "Comfortable rooms, mountain-view balconies and warm hospitality in Chail, Himachal Pradesh.",
+          "Clean rooms with private mountain-view balconies, family rooms and warm hospitality — rated among the best hotels in Chail, Himachal Pradesh.",
       },
     ],
     links: [{ rel: "canonical", href: "https://www.sharmahotelchailinn.com/" }],
@@ -44,10 +48,10 @@ export const Route = createFileRoute("/")({
 });
 
 const stayHighlights = [
-  { icon: Mountain, title: "Himalayan views", detail: "A slower pace in the hills" },
-  { icon: Users, title: "Family friendly", detail: "Comfortable stays for all" },
-  { icon: Coffee, title: "On-site dining", detail: "Home-style meals" },
-  { icon: MapPin, title: "Chail, Himachal", detail: "Close to local highlights" },
+  { icon: Mountain, title: "Best mountain views", detail: "Balconies over the Chail hills" },
+  { icon: Users, title: "Best for families", detail: "Spacious family rooms" },
+  { icon: Coffee, title: "On-site dining", detail: "Home-style Himachali meals" },
+  { icon: MapPin, title: "Top Chail location", detail: "Walk to the sanctuary & palace" },
 ];
 
 function StayHighlights() {
@@ -107,6 +111,43 @@ function GoldMarquee() {
   );
 }
 
+function BookingTrustStrip() {
+  const points = [
+    "Best-rate guarantee on direct booking",
+    "Reply within minutes on WhatsApp",
+    "Free parking · Free Wi-Fi",
+    "Walk to Chail Wildlife Sanctuary",
+  ];
+  return (
+    <section
+      aria-label="Why book direct with Sharma Hotel Chail Inn"
+      className="bg-charcoal py-16 lg:py-20"
+    >
+      <div className="mx-auto max-w-7xl px-5 lg:px-10">
+        <Reveal className="text-center">
+          <p className="eyebrow">Book Direct, Book Easy</p>
+          <h2 className="mt-4 text-3xl leading-tight text-ivory sm:text-4xl">
+            Reserve the Best Stay in Chail — in One Message.
+          </h2>
+        </Reveal>
+        <div className="mt-12 grid gap-px overflow-hidden border border-ivory/15 sm:grid-cols-2 lg:grid-cols-4">
+          {points.map((point, i) => (
+            <Reveal key={point} delay={i * 0.06}>
+              <div className="glass-dark flex h-full items-center gap-3 px-6 py-7">
+                <span className="size-1.5 shrink-0 rotate-45 bg-gold" />
+                <p className="text-sm text-ivory/85">{point}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+        <Reveal delay={0.2} className="mt-10 flex justify-center">
+          <GoldButton href="/contact#booking">Check Availability Now</GoldButton>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
 function Index() {
   return (
     <SiteLayout>
@@ -125,6 +166,7 @@ function Index() {
       <WhyStay />
       <Testimonials />
       <FAQ />
+      <BookingTrustStrip />
       <Booking />
       <MapSection />
     </SiteLayout>

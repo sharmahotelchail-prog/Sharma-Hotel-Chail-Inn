@@ -90,9 +90,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-ivory/15 pt-8 sm:flex-row">
-          <p className="text-xs text-ivory/50">
-            &copy; {new Date().getFullYear()} {HOTEL.name}. All rights reserved.
-          </p>
+          <p className="text-xs text-ivory/50">&copy; 2026 {HOTEL.name}. All rights reserved.</p>
           <p className="text-xs text-ivory/50">Chail, Himachal Pradesh, India</p>
         </div>
       </div>

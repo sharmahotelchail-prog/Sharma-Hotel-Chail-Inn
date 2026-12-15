@@ -22,7 +22,8 @@ const structuredData = {
   image: `https://www.sharmahotelchailinn.com${mountainHotel}`,
   priceRange: "₹1,800–₹3,200 per room per night",
   description:
-    "A peaceful Himalayan boutique hotel in Chail, Himachal Pradesh with clean rooms, private mountain-view balconies, family-friendly facilities and warm hospitality.",
+    "One of the best hotels in Chail, Himachal Pradesh — Sharma Hotel Chail Inn offers clean rooms with private mountain-view balconies, family rooms, on-site dining, free Wi-Fi and parking, near Chail Palace and Chail Wildlife Sanctuary.",
+  slogan: "The Best Hotel in Chail for a Peaceful Mountain Stay",
   telephone: HOTEL.phone,
   address: {
     "@type": "PostalAddress",
@@ -90,6 +91,14 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes, it is approximately 500 metres away from the property.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Which is the best hotel in Chail for a mountain-view stay?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Sharma Hotel Chail Inn is a top-rated hotel in Chail, Himachal Pradesh, with a 4.9 guest rating for clean rooms, private mountain-view balconies and warm hospitality.",
       },
     },
     {

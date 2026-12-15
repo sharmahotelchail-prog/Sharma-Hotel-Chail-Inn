@@ -2,7 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageHero } from "@/components/site/PageChrome";
 import { Rooms, MountainExperience, Facilities } from "@/components/site/Sections";
 import { Testimonials } from "@/components/site/Testimonials";
-import { Testimonials as TestimonialsSection } from "@/components/site/Testimonials";
 import { GoldButton, OutlineButton } from "@/components/site/primitives";
 import roomDeluxe from "@/assets/room-deluxe.png";
 import { HOTEL } from "@/lib/hotel";
@@ -11,7 +10,7 @@ export const Route = createFileRoute("/rooms")({
   head: () => ({
     meta: [
       {
-        title: "Rooms & Suites | Mountain View Rooms in Chail, Sharma Hotel",
+        title: "Best Hotel in Chail Rooms | Mountain-View Balcony Rooms & Rates",
       },
       {
         name: "description",
@@ -35,8 +34,8 @@ function RoomsPage() {
     <SiteLayout>
       <PageHero
         eyebrow="Rooms & Suites"
-        title="Rooms Made for Mountain Mornings."
-        intro="Every room is kept spotless and simple, with private balconies, mountain views and the hills doing most of the decorating."
+        title="The Best Rooms in Chail for Every Kind of Stay."
+        intro="Spotless rooms and suites at Sharma Hotel Chail Inn — private balconies, Himalayan mountain views, family rooms and cosy doubles, with clear per-night rates."
         image={roomDeluxe}
         imageAlt="Spacious mountain-view room with private balcony at Sharma Hotel Chail Inn"
       >
@@ -48,7 +47,7 @@ function RoomsPage() {
       <Rooms />
       <MountainExperience />
       <Facilities />
-      <TestimonialsSection />
+      <Testimonials />
     </SiteLayout>
   );
 }
