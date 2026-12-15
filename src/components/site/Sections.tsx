@@ -56,9 +56,9 @@ export function Welcome() {
 
         <div>
           <SectionHeading
-            eyebrow="Welcome"
-            title="Stay Close to the Mountains."
-            intro="Sharma Hotel Chail Inn offers travellers a comfortable and peaceful stay in the scenic hills of Chail, with clean rooms, beautiful mountain views and friendly hospitality."
+            eyebrow="Welcome to Sharma Hotel Chail Inn"
+            title="The Best Hotel in Chail for a Peaceful Himalayan Stay."
+            intro="Sharma Hotel Chail Inn is a top-rated hotel in Chail, Himachal Pradesh — clean, comfortable rooms, private balconies with mountain views, free Wi-Fi and parking, on-site dining and warm Himachali hospitality, just minutes from Chail Palace and Chail Wildlife Sanctuary."
           />
           <Reveal delay={0.15}>
             <ul className="mt-9 grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
@@ -120,7 +120,7 @@ export function Highlights() {
           eyebrow="Why Guests Return"
           title="Hotel Highlights"
           align="center"
-          intro="Small details, thoughtfully maintained — the reasons our guests remember their stay in the hills."
+          intro="Small details, thoughtfully maintained — the reasons our guests call us one of the best hotels in Chail, Himachal Pradesh."
         />
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {highlights.map((h, i) => (

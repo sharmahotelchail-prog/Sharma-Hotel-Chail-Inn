@@ -60,7 +60,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           className="mt-6 max-w-3xl text-[2.6rem] leading-[1.02] text-ivory sm:text-6xl lg:text-7xl"
         >
-          Your Mountain Escape <span className="text-shimmer">in Chail.</span>
+          The Best Hotel in Chail <span className="text-shimmer">for Mountain-View Stays.</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 22 }}
@@ -68,15 +68,35 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.5 }}
           className="mt-7 max-w-xl text-base leading-relaxed text-ivory/90 sm:text-lg"
         >
-          Slow mornings, warm hospitality and comfortable rooms with private balconies and views
-          across the hills of Himachal Pradesh.
+          Sharma Hotel Chail Inn brings peaceful Himalayan views, private balconies, clean rooms and
+          warm hospitality together near Chail Wildlife Sanctuary and Chail Palace.
         </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.9, delay: 0.6 }}
+          className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[0.62rem] uppercase tracking-[0.17em] text-ivory/75"
+        >
+          <span className="flex items-center gap-2">
+            <span className="font-[family-name:var(--font-display)] text-lg text-gold">4.9</span>
+            Guest-rated stay
+          </span>
+          <span className="flex items-center gap-2">
+            <span className="size-1.5 rotate-45 bg-gold" />
+            Private mountain balconies
+          </span>
+          <span className="flex items-center gap-2">
+            <span className="size-1.5 rotate-45 bg-gold" />
+            Family-friendly rooms
+          </span>
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 22 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.65 }}
-          className="mt-10 grid w-full max-w-2xl gap-3 sm:flex sm:flex-wrap"
+          transition={{ duration: 1, delay: 0.72 }}
+          className="mt-9 grid w-full max-w-2xl gap-3 sm:flex sm:flex-wrap"
         >
           <a
             href="#booking"
